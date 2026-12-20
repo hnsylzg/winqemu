@@ -2,6 +2,8 @@
 
 WINQ-EMU 启动器，winq-emu-qemu 项目的 GUI 前端。用图形界面在本机配置并启动 QEMU 虚拟机。
 
+![WINQ-EMU 启动器界面](docs/readme-sample.png)
+
 ## 功能
 
 - 管理多台虚拟机（磁盘、ISO、启动顺序、BIOS / UEFI 引导）
