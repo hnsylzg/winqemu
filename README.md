@@ -15,7 +15,7 @@ WINQ-EMU 启动器，winq-emu-qemu 项目的 GUI 前端。用图形界面在本�
 
 ## 构建
 
-需要 .NET 9 SDK 与 Windows。
+需要 .NET 10 SDK 与 Windows。
 
     dotnet publish -c Release -p:PublishSingleFile=true -p:SelfContained=false -r win-x64
 
